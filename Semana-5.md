@@ -28,7 +28,7 @@ Desde un punto de vista técnico y arquitectónico, el proyecto será desarrolla
 
 ### 🔧 Descripción inicial de la arquitectura (ECS)
 
-## 🧩 Entidades
+### 🧩 Entidades
 
 Las entidades representan objetos del juego. No contienen lógica ni datos por sí mismas, pero se definen por sus componentes.
 
@@ -36,7 +36,7 @@ Las entidades representan objetos del juego. No contienen lógica ni datos por s
 |----------------|--------------------|
 |                |                    |
 
-## 🧩 Componentes
+### 🧩 Componentes
 
 Los componentes contienen los datos. Se adjuntan a las entidades para dotarlas de comportamiento.
 
@@ -44,9 +44,8 @@ Los componentes contienen los datos. Se adjuntan a las entidades para dotarlas d
 |------------------------|------------------|
 |                        |                  |
 
----
 
-## ⚙️ Sistemas
+### ⚙️ Sistemas
 
 | **Sistema**      | **Descripción**     |
 |------------------|---------------------|
